@@ -1,0 +1,3 @@
+Welcome to the JaxCore-CS wiki!
+
+Here you will find documentation for things like DevTools, Patch notes, etc...
